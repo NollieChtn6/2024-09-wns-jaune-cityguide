@@ -2,6 +2,8 @@
 
 ![Logo de l'application CityGuide](./frontend/src/assets/logo.png)
 
+<img src="frontend/src/assets/cityguide_final_result.png" alt="Password generator interface" width="250"/>
+
 [![CI Status](https://github.com/WildCodeSchool/2024-09-wns-jaune-cityguide/actions/workflows/ci.yaml/badge.svg?branch=dev)](https://github.com/WildCodeSchool/2024-09-wns-jaune-cityguide/actions/workflows/ci.yaml)
 
 **CityGuide** est une application web fullstack composée de :  
